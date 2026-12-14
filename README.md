@@ -27,7 +27,7 @@ Rather than abstract frameworks, every project in this repository—and its link
 
 | Project | Domain & Problem | Key Artifacts | Status |
 |---|---|---|---|
-| **[BroadcastGuard](https://github.com/mukapo/broadcast-guard)** | **Cloud Playout & Live Signal Zero-Trust Monitor** — Protecting live broadcast ingest & MCR control planes against stream hijacking and unauthorized switching without adding on-air latency. | PRD, Mermaid Architecture, STRIDE Threat Model, ADRs, Interactive Failover Simulator | Planned (Next) |
+| **[BroadcastGuard](https://github.com/mukapo/broadcast-guard)** | **Cloud Playout & Live Signal Zero-Trust Monitor** — Protecting live broadcast ingest & MCR control planes against stream hijacking and unauthorized switching without adding on-air latency. | PRD, Mermaid Architecture, STRIDE Threat Model, ADRs, Interactive Failover Simulator | **Live (MVP v1.0)** |
 | **[VeriNews (C2PA)](https://github.com/mukapo/verinews-c2pa)** | **Newsroom Content Authenticity Gate** — Cryptographic provenance & deepfake defense integrated into breaking-news production workflows. | PRD, PKI/C2PA Pipeline, Threat Model, Tamper-Detection Web/CLI MVP | Planned |
 | **[StreamShield OTT](https://github.com/mukapo/streamshield-ott)** | **Anti-Piracy, Forensic Watermarking & QoE Intelligence** — Real-time piracy & credential-stuffing detection balanced against subscriber friction and live sports QoE. | Business Case/ROI, OTT Traffic Simulator, SQL Churn/Piracy Analytics, Dashboard | Planned |
 
